@@ -1,0 +1,79 @@
+Project Documentation  
+
+DISNEY PLUS SHOW DATA ANALYSIS USING EXCEL AND POWER BI
+
+1.Project Overview 
+
+	This project focuses on analyzing the Disney+ shows dataset using Excel and Power BI. The main objective is to clean and preprocess raw data, identify patterns, and create interactive dashboards for better insights into content distribution, genres, ratings, and release trends.
+
+2.Tools Used 
+
+• Microsoft Excel (Power Query for data cleaning) 
+• Power BI (Data visualization and dashboard creation)
+
+3.Dataset 
+
+Source – Disney plus show dataset (sample dataset)
+
+Data contains:
+• Title 
+• Genre 
+• Release Year 
+• Rating 
+• Duration 
+• Director 
+• Cast 
+• Country 
+• Date Added
+
+4.Steps Followed 
+
+ Step 1:  Data Preprocessing in Excel (Power Query)
+
+•	Removed null and duplicate values
+•	Cleaned columns like Genre, Awards, Rating
+•	Split columns using delimiter (e.g., Genre column)
+•	Extracted numeric values (e.g., awards, duration)
+•	Standardized date format
+•	Renamed columns properly
+
+Step 2:  Data Transformation
+
+•	Created new columns (e.g., Year, Month from Date Added)
+•	Converted data types (text → number, date format)
+
+Step 3: Data Loading
+
+•	Loaded cleaned dataset into Power BI
+
+Step 4: Dashboard Creation in Power BI
+
+•	Created KPI cards (Total Shows, Movies, Ratings count)
+
+Built visuals:
+•	Bar charts (Top rated titles)
+•	Donut chart (Total movies by type)
+•	Line charts (Total titles by new year)
+•	Map (total titles by country)
+•	Added slicers (Year, Genre, Country)
+•	Implemented drill-through for detailed analysis
+
+5. Key Insights 
+
+• Highest rated title: A Goofy Movie 
+• Movies and Series are equally distributed 
+• Most titles released after 2000 
+• USA has highest number of titles
+
+6.Files Included –
+
+‘disney plus show.xlsx’ – Cleaned data and basic analysis 
+‘Data visualization and dashboard.pbix’ – Power BI dashboard 
+‘README.md’ – Project description 
+
+7.How to Use – 
+
+• Open Excel file to view cleaned data 
+• Open Power BI file (.pbix) to explore dashboard 
+• Use slicers to filter data and analyze insights
+
